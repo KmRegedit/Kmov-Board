@@ -2,7 +2,7 @@
 
 # KMOV Board
 
-Bảng trắng dành cho giáo viên và học sinh trên Windows. Viết và vẽ trên bảng hoặc PDF, lưu bảng để chỉnh sửa tiếp và xuất PDF có dấu KMOV.
+Bảng trắng trên Windows dành cho giáo viên và học sinh. Viết, vẽ và chữa bài trực tiếp trên bảng hoặc PDF, lưu lại để chỉnh sửa tiếp và xuất PDF có dấu KMOV.
 
 ## Tính năng
 
@@ -15,11 +15,11 @@ Bảng trắng dành cho giáo viên và học sinh trên Windows. Viết và v�
 
 ## Tải và cài đặt
 
-1. Vào **Releases** của dự án và tải `KMOVBoard-Setup-1.0.0.exe` khi bản phát hành đã được đăng. Địa chỉ Releases chính thức [CẦN BỔ SUNG].
-2. Mở bộ cài, làm theo hướng dẫn. Bộ cài cài cho tài khoản Windows hiện tại và đăng ký mở file `.kmov`.
+1. Mở [Releases](https://github.com/KmRegedit/Kmov-Board/releases) và tải bộ cài Windows từ mục **Assets** của bản phát hành. Tên bộ cài 1.0.0 là `KMOVBoard-Setup-1.0.0.exe`.
+2. Mở bộ cài và làm theo hướng dẫn. Bộ cài dành cho tài khoản Windows hiện tại và đăng ký mở file `.kmov`.
 3. Mở KMOV Board từ menu Start hoặc nhấp đúp file `.kmov`.
 
-Máy đích cần Windows 10/11 64-bit tương thích x64. Bản đóng gói không yêu cầu cài Python. Cấu hình RAM tối thiểu [CẦN BỔ SUNG].
+Nếu Releases chưa có bộ cài, hãy chờ bản phát hành được đăng. Bản đóng gói dành cho Windows 10/11 64-bit tương thích x64 và không yêu cầu cài Python. Chưa có mức RAM tối thiểu được xác nhận.
 
 ## Đặt mặc định cho PDF
 
@@ -41,7 +41,7 @@ Nhấp phải một file PDF, chọn **Open with / Mở bằng**, chọn **Choos
 
 ## Câu hỏi thường gặp
 
-**Windows SmartScreen cảnh báo?** Bộ cài tự xây dựng có thể chưa được ký số hoặc chưa có đủ danh tiếng. Kiểm tra nguồn tải và nhà phát hành trước khi chạy. Nếu không xác minh được, hãy dừng và liên hệ người phát hành. Thông tin chữ ký của bản phát hành chính thức [CẦN BỔ SUNG].
+**Windows SmartScreen cảnh báo?** Bộ cài 1.0.0 được xây dựng chưa ký số. Kiểm tra nguồn tải và nhà phát hành trước khi chạy. Nếu không xác minh được, hãy dừng và liên hệ người phát hành.
 
 **Không thấy KMOV Board trong danh sách mở PDF?** Cài bộ cài của dự án, sau đó mở lại hộp thoại chọn ứng dụng hoặc tìm trong Default apps.
 
@@ -51,6 +51,8 @@ Nhấp phải một file PDF, chọn **Open with / Mở bằng**, chọn **Choos
 
 ## Chạy từ mã nguồn
 
+Các lệnh dưới đây dành cho **gói mã nguồn đầy đủ** có `main.py`, `requirements.txt` và thư mục `src/`. Nhánh này hiện chứa tài liệu và logo. Hãy dùng gói mã nguồn đầy đủ khi các file ứng dụng được công bố.
+
 Cài Python 3.12 64-bit trên Windows, sau đó mở PowerShell tại thư mục dự án.
 
 ```powershell
@@ -59,7 +61,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe main.py
 ```
 
-Hoặc chạy `run.bat`. Để chạy kiểm tra tự động:
+Hoặc chạy `run.bat`. Để chạy kiểm tra tự động trong gói mã nguồn đầy đủ
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -t .
@@ -73,8 +75,8 @@ Hoặc chạy `run.bat`. Để chạy kiểm tra tự động:
 .\installer\build.ps1
 ```
 
-Kết quả nằm trong `dist/KMOVBoard/` và `dist/installer/`. Có thể dùng `-SkipInstaller` để chỉ tạo ứng dụng hoặc `-InnoCompiler` để chỉ đường dẫn đến `ISCC.exe`. Xem thêm [hướng dẫn nghiệm thu](docs/verification.md).
+Kết quả nằm trong `dist/KMOVBoard/` và `dist/installer/`. Có thể dùng `-SkipInstaller` để chỉ tạo ứng dụng hoặc `-InnoCompiler` để chỉ đường dẫn đến `ISCC.exe`.
 
 ## Giấy phép
 
-Giấy phép mã nguồn dự án [CẦN BỔ SUNG]. Giấy phép các font đi kèm nằm trong `assets/fonts/`.
+Giấy phép cho mã nguồn KMOV Board chưa được công bố. Các font và thư viện đi kèm có giấy phép riêng trong gói phân phối tương ứng.
