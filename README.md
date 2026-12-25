@@ -51,7 +51,7 @@ Nhấp phải một file PDF, chọn **Open with / Mở bằng**, chọn **Choos
 
 ## Chạy từ mã nguồn
 
-Các lệnh dưới đây dành cho **gói mã nguồn đầy đủ** có `main.py`, `requirements.txt` và thư mục `src/`. Nhánh này hiện chứa tài liệu và logo. Hãy dùng gói mã nguồn đầy đủ khi các file ứng dụng được công bố.
+Tải hoặc clone kho dự án, mở PowerShell tại thư mục chứa `main.py` và `requirements.txt`.
 
 Cài Python 3.12 64-bit trên Windows, sau đó mở PowerShell tại thư mục dự án.
 
@@ -76,6 +76,24 @@ Hoặc chạy `run.bat`. Để chạy kiểm tra tự động trong gói mã ngu
 ```
 
 Kết quả nằm trong `dist/KMOVBoard/` và `dist/installer/`. Có thể dùng `-SkipInstaller` để chỉ tạo ứng dụng hoặc `-InnoCompiler` để chỉ đường dẫn đến `ISCC.exe`.
+
+Xem [hướng dẫn đóng gói](docs/packaging.md) và [hướng dẫn nghiệm thu](docs/verification.md).
+
+## Cấu trúc dự án
+
+```text
+assets/
+  fonts/          Font và giấy phép đi kèm
+  icons/          Biểu tượng Windows
+  svg/            Header, footer và logo
+src/kmov_board/   Mã ứng dụng Python
+tests/            Kiểm tra và bài đo hiệu năng
+installer/        Bộ cài Inno Setup và lệnh đóng gói
+docs/             Tài liệu kỹ thuật và số đo
+.github/          Quy trình kiểm tra và mẫu báo lỗi
+```
+
+Tham khảo [cấu trúc ứng dụng](docs/architecture.md), [hướng dẫn đóng góp](CONTRIBUTING.md) và [lịch sử thay đổi](CHANGELOG.md).
 
 ## Giấy phép
 

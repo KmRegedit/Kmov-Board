@@ -1,0 +1,9 @@
+{
+  "strokes": 5000,
+  "zoom": 800,
+  "frames": 20,
+  "max_frame_ms": 82.4335,
+  "over_33ms": 20,
+  "max_live_frame_ms": 170.5548,
+  "live_over_33ms": 40
+}
